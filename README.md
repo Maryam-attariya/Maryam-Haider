@@ -3,7 +3,6 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Maryam</h1>
-<h3 align="center">💻 MERN Stack Developer</h3>
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
@@ -72,12 +71,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=maryam-attariya&theme=tokyonight" />
 </p>
 
-<h3 align="center">🐍 GitHub Contribution Snake</h3>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1c2c,100:928dab&height=100&section=footer" />
-</p>
