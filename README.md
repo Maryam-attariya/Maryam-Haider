@@ -1,36 +1,48 @@
-# 👋 Hi, I'm Maryam Attaria
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1c2c,100:928dab&height=200&section=header&text=MERN%20Stack%20Developer&fontSize=35&fontColor=ffffff" />
+</p>
 
-<h3 align="center">🚀 MERN Stack Developer | React.js | Node.js | MongoDB</h3>
+<h1 align="center">Hi 👋, I'm Maryam Attaria</h1>
+
+<h3 align="center">🚀 MERN Stack Developer</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=MERN%20Stack%20Developer&fontSize=35&fontColor=ffffff" />
+  Building responsive, dynamic and user-friendly web applications.
 </p>
 
 <p align="center">
-  Building responsive, dynamic and user-friendly web applications with modern web technologies.
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=maryam-attariya&theme=tokyonight&no-frame=true&row=1&column=6" />
+  </a>
 </p>
 
 ---
 
-### 💫 About Me
+<h3 align="center">👩‍💻 About Me</h3>
 
-- 👩‍💻 I'm a **MERN Stack Developer** passionate about building web applications.
-- 🌱 Currently improving my skills in **MERN Stack Development**.
-- 💻 Experienced in building responsive frontend interfaces and backend APIs.
-- 🔭 Working with **React.js, Node.js, Express.js and MongoDB**.
-- 💬 Ask me about **HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB and REST APIs**.
-- 📫 Reach me at **maryamattariya2008@gmail.com**
-- ⚡ I love turning ideas into functional web applications.
+<p align="center">
+  🌱 Currently improving my skills in MERN Stack Development.
+  <br/>
+  💻 Passionate about building full-stack web applications.
+  <br/>
+  🔭 Working with React.js, Node.js, Express.js and MongoDB.
+  <br/>
+  💬 Ask me about HTML, CSS, JavaScript, React.js, Node.js, Express.js and REST APIs.
+  <br/>
+  📫 Contact: <b>maryamattariya2008@gmail.com</b>
+  <br/>
+  ⚡ I love turning ideas into functional web applications.
+</p>
 
 ---
 
-### 🛠️ Languages & Technologies
+<h3 align="center">🛠️ Languages & Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,express,mongodb" />
 </p>
 
-### ⚙️ Tools & Platforms
+<h3 align="center">⚙️ Tools & Platforms</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" />
@@ -38,17 +50,7 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [ShopWave](https://shopwave-pk.vercel.app/) | E-commerce web application | React, JavaScript |
-| [Student Management System](https://student-management-system-u2cr.vercel.app/) | Student management application | MERN Stack |
-| [Portfolio Website](https://my-portfolio-five-lemon-27.vercel.app/) | Personal developer portfolio | React, Tailwind CSS |
-
----
-
-### 📊 GitHub Statistics
+<h3 align="center">📊 GitHub Statistics</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=maryam-attariya&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -64,7 +66,7 @@
 
 ---
 
-### 🌐 Connect With Me
+<h3 align="center">🌐 Connect With Me</h3>
 
 <p align="center">
   <a href="https://github.com/Maryam-attariya">
@@ -83,10 +85,14 @@
 
 ---
 
-<p align="center">
-  <b>💻 Code. Learn. Build. Grow.</b>
-</p>
+<h3 align="center">🐍 My GitHub Contribution Graph</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" />
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
+<h3 align="center">✨ Code. Learn. Build. Grow. ✨</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1c2c,100:928dab&height=100&section=footer" />
 </p>
